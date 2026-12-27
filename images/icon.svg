@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Another sheet behind, and a page with a folded corner that carries the mark of Nivra. -->
+  <rect x="19" y="1" width="41" height="51" rx="4.500" fill="#00A9C7"/>
+  <path d="M9.500 8.500 H36 L51 23.500 V57.500 A5 5 0 0 1 46 62.500 H9.500 A5 5 0 0 1 4.500 57.500 V13.500 A5 5 0 0 1 9.500 8.500 Z" fill="#0A58D0" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M36 8.500 L51 23.500 H39.500 A3.500 3.500 0 0 1 36 20 Z" fill="#BFE0FF"/>
+  <g transform="translate(11.300,26.500) scale(.5)" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M7,18 L18,33 V57 H7 Z"/><path d="M57,46.500 L46,31.500 V25.500 H57 Z"/><path d="M7,7 H19 L57,57 H45 Z"/><circle cx="51.500" cy="12" r="8" fill="#FF9F1A" stroke="none"/></g>
+</svg>
