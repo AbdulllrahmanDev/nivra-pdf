@@ -6,7 +6,7 @@
 
 إضافة لأوتوكاد تطبع **لوحات كثيرة إلى PDF في خطوة واحدة**، وتنشئ اللوحات نفسها أيضًا. اختر اللوحات واضغط Export، فتحصل على ملف واحد يجمعها بالترتيب، أو على ملف لكل لوحة.
 
-**[تحميل آخر نسخة](https://github.com/AbdulllrahmanDev/nivra-pdf/releases/latest/download/NivraPdf-Setup.exe)** | [كل النسخ](https://github.com/AbdulllrahmanDev/nivra-pdf/releases)
+**[الموقع](https://nivra.abdulllrahman.dev/pdf)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/panel-dark.png">
@@ -43,7 +43,7 @@
 ## التثبيت
 
 1. احفظ عملك وأغلق أوتوكاد.
-2. حمّل `NivraPdf-Setup.exe` وشغّله. ملف التثبيت غير موقّع بعد، لذلك قد يذكر ويندوز أن الناشر غير معروف. قيمة SHA-256 لكل ملف مكتوبة في [صفحة إصداره](https://github.com/AbdulllrahmanDev/nivra-pdf/releases).
+2. شغّل ملف التثبيت. النسخة القادمة ستكون في [الموقع](https://nivra.abdulllrahman.dev/pdf). ملف التثبيت غير موقّع بعد، لذلك قد يذكر ويندوز أن الناشر غير معروف.
 3. افتح أوتوكاد وأي رسمة. ستجد تبويبة **Nivra PDF** في الـ Ribbon، والأمر `NIVRAPDF` يفتحها أيضًا.
 
 النسخة الأحدث تحل محل الموجودة عندك.
