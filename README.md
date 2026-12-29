@@ -4,7 +4,7 @@
 
 Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**, and makes the sheets too. Choose the sheets, press Export, and get one PDF with all of them in order, or one PDF for each.
 
-**[Download the latest version](https://github.com/AbdulllrahmanDev/nivra-pdf/releases/latest/download/NivraPdf-Setup.exe)** | [All versions](https://github.com/AbdulllrahmanDev/nivra-pdf/releases)
+**[Website](https://nivra.abdulllrahman.dev/pdf)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/panel-dark.png">
@@ -41,7 +41,7 @@ Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**, a
 ## Install
 
 1. Save your work and close AutoCAD.
-2. Download and run `NivraPdf-Setup.exe`. The installer is not signed yet, so Windows may say that its publisher is unknown. The SHA-256 of each file is shown on its [release](https://github.com/AbdulllrahmanDev/nivra-pdf/releases).
+2. Run the installer. The next version will be on the [website](https://nivra.abdulllrahman.dev/pdf). The installer is not signed yet, so Windows may say that its publisher is unknown.
 3. Open AutoCAD and a drawing. The **Nivra PDF** tab is on the ribbon; the command `NIVRAPDF` opens it too.
 
 A newer version replaces the one you have.
@@ -73,6 +73,6 @@ Open an [issue](https://github.com/AbdulllrahmanDev/nivra-pdf/issues) or write t
 
 ---
 
-Nivra PDF belongs to the [Nivra](https://nivra.abdulllrahman.dev) family and works without the other programs. This repository holds the installers, not the source code.
+Nivra PDF belongs to the [Nivra](https://nivra.abdulllrahman.dev) family and works without the other programs. This repository holds this page, not the source code.
 
 By [Abdulrahman Hussein](https://abdulllrahman.dev). AutoCAD and Civil 3D are trademarks of Autodesk. Nivra PDF is independent of Autodesk.
