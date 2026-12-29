@@ -2,7 +2,7 @@
 <h1 align="center">Nivra PDF</h1>
 <p align="center"><a href="README.ar.md"><img src="images/read-arabic.svg" height="34" alt="اقرأ بالعربية"></a></p>
 
-Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**. Choose the sheets, press Export, and get one PDF with all of them in order, or one PDF for each.
+Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**, and makes the sheets too. Choose the sheets, press Export, and get one PDF with all of them in order, or one PDF for each.
 
 **[Download the latest version](https://github.com/AbdulllrahmanDev/nivra-pdf/releases/latest/download/NivraPdf-Setup.exe)** | [All versions](https://github.com/AbdulllrahmanDev/nivra-pdf/releases)
 
@@ -12,6 +12,13 @@ Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**. C
 </picture>
 
 ## What it does
+
+**Makes the sheets**
+- **Plan**: mark one window over the plan, and what is drawn in it is divided into sheets of the paper and scale you choose, evenly around the drawing however roughly you mark it; Auto finds a scale at which it can be read, Smart finds the best paper as well, and In One puts all of it on one sheet. The first shows the whole plan with the numbered parts; each of the others has a small key plan with its part marked, and the diameters of its pipes
+- **Profiles**: moves them into sheets in their order, two or three rows on each, without changing their size, on one line beside each other and with a line between the rows, and lists their names
+- Draws a numbered frame for each sheet in the model, on a layer that is never printed, and makes a layout with a title block for each
+- The title block is filled in with a simple form, and a preview shows at once what it looks like: names of the project, the owner, the consultants and the contractors, as many as you need below each other, in the order you want, each with its logo at the left or the right of the name. Save it under a name and choose it from the list. **Change the shape** makes a drawing of it, where lines and fields can be moved in AutoCAD
+- On the sheets it is one block: **Edit in this drawing** opens it in the block editor, and a change is seen on all sheets of that drawing at once, while the title block in the program stays as it is
 
 **Finds the sheets in three ways**
 - **Layouts**: every layout is a sheet, and you can leave some out
@@ -55,6 +62,8 @@ The small arrow beside the export button moves the settings from the ribbon to a
 
 | Command | What it does |
 |---|---|
+| `NIVRAPDFDIVIDE` | Divides a plan into sheets |
+| `NIVRAPDFPROFILES` | Puts profiles into sheets |
 | `NIVRAPDF` or `PDFAUTO` | Opens the settings |
 | `WINPDF`, `WPLOT` or `LOOPPLOT` | Picks sheets one by one |
 
