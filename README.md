@@ -41,10 +41,12 @@ Nivra PDF is an AutoCAD add-in that prints **many sheets to PDF in one step**, a
 ## Install
 
 1. Save your work and close AutoCAD.
-2. Run the installer. The next version will be on the [website](https://nivra.abdulllrahman.dev/pdf). The installer is not signed yet, so Windows may say that its publisher is unknown.
+2. Download the installer from the [website](https://nivra.abdulllrahman.dev/pdf) and run it. The installer is not signed yet, so Windows may say that its publisher is unknown.
 3. Open AutoCAD and a drawing. The **Nivra PDF** tab is on the ribbon; the command `NIVRAPDF` opens it too.
 
 A newer version replaces the one you have.
+
+Exporting, making sheets and numbering them need an activation: one password for each computer, once a year, the same one as for Nivra. Write to [nivra@abdulllrahman.dev](mailto:nivra@abdulllrahman.dev) for it.
 
 **Works in:** AutoCAD and Civil 3D 2021 to 2027 on 64-bit Windows. It has been tested on AutoCAD 2026; the other releases have not been tried yet.
 
@@ -56,7 +58,7 @@ A newer version replaces the one you have.
 4. Choose one PDF for all or one for each sheet, and the folder
 5. Press **Export**
 
-The small arrow beside the export button moves the settings from the ribbon to a panel: floating, on the left, on the right or at the bottom.
+The small settings button beside the export button opens a window. There you choose whether Nivra PDF is in the ribbon or in a panel: floating, on the left, on the right or at the bottom. The activation is there too.
 
 ## Commands
 
@@ -66,6 +68,7 @@ The small arrow beside the export button moves the settings from the ribbon to a
 | `NIVRAPDFPROFILES` | Puts profiles into sheets |
 | `NIVRAPDF` or `PDFAUTO` | Opens the settings |
 | `WINPDF`, `WPLOT` or `LOOPPLOT` | Picks sheets one by one |
+| `NIVRAPDFACTIVATE` | Shows until when it is activated, and takes the password |
 
 ## Problems and ideas
 
